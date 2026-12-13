@@ -12,7 +12,7 @@
     "ci": "npm run check && npm test && npm run validate && npm run build"
   },
   "dependencies": {
-    "astro": "7.4.13"
+    "astro": "7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
